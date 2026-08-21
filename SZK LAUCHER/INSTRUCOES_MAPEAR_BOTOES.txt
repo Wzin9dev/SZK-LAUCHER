@@ -1,0 +1,100 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           COMO MAPEAR OS BOTÕES DAS IMAGENS DO FIGMA         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+O launcher agora usa suas imagens do Figma como interface completa!
+Mas preciso que você me informe as POSIÇÕES DOS BOTÕES nas imagens.
+
+
+📋 PASSO 1: EXECUTAR O MAPEADOR
+══════════════════════════════════════════════════════════════
+
+Execute o arquivo:
+    → python mapear_botoes.py
+
+Uma janela abrirá com sua imagem do Figma.
+
+
+🖱️ PASSO 2: CLICAR NOS BOTÕES
+══════════════════════════════════════════════════════════════
+
+Para CADA BOTÃO na imagem:
+
+1. Clique no canto SUPERIOR ESQUERDO do botão
+2. Clique no canto INFERIOR DIREITO do botão
+
+O programa desenhará um retângulo verde e mostrará o código no console.
+
+
+📝 PASSO 3: COPIAR AS COORDENADAS
+══════════════════════════════════════════════════════════════
+
+O programa imprimirá algo como:
+
+------------------------------------------------------------
+CÓDIGO DO BOTÃO:
+------------------------------------------------------------
+btn_x1 = int(312 * prop_x)
+btn_y1 = int(500 * prop_y)
+btn_x2 = int(712 * prop_x)
+btn_y2 = int(580 * prop_y)
+------------------------------------------------------------
+
+
+🎮 BOTÕES QUE PRECISO MAPEAR
+══════════════════════════════════════════════════════════════
+
+TELA INICIAL (primeira imagem):
+   □ Botão "JOGAR"
+   □ Botão "CONFIGURAÇÕES"  
+   □ Botão "SAIR"
+
+TELA DE CONFIGURAÇÕES (segunda imagem):
+   □ Botão "SELECIONAR EMULADOR"
+   □ Botão "SELECIONAR ROM"
+   □ Botão "VOLTAR" (ou "FECHAR")
+
+
+📤 PASSO 4: ME ENVIAR AS COORDENADAS
+══════════════════════════════════════════════════════════════
+
+Depois de mapear todos os botões, me envie as coordenadas.
+
+Exemplo do que preciso:
+
+TELA INICIAL:
+- Botão JOGAR: x1=312, y1=500, x2=712, y2=580
+- Botão CONFIGURAÇÕES: x1=312, y1=600, x2=712, y2=660
+- Botão SAIR: x1=312, y1=680, x2=712, y2=730
+
+TELA CONFIGURAÇÕES:
+- Botão SELECIONAR EMULADOR: x1=200, y1=300, x2=500, y2=360
+- Botão SELECIONAR ROM: x1=524, y1=300, x2=824, y2=360
+- Botão VOLTAR: x1=362, y1=680, x2=662, y2=730
+
+
+💡 DICAS
+══════════════════════════════════════════════════════════════
+
+• Se clicar errado, feche o programa e abra novamente
+• Os cliques devem ser nos CANTOS do botão (não no centro)
+• Primeiro canto superior esquerdo, depois inferior direito
+• Anote as coordenadas de cada botão
+
+
+🔧 ALTERNATIVA: ME DESCREVER AS POSIÇÕES
+══════════════════════════════════════════════════════════════
+
+Se não quiser usar o mapeador, pode me descrever onde estão os botões:
+
+Exemplo:
+"O botão JOGAR está no centro da tela, começando em 30% da altura
+e ocupando 40% da largura..."
+
+
+═══════════════════════════════════════════════════════════════
+
+Depois que eu tiver as coordenadas, vou atualizar o launcher
+e ele ficará EXATAMENTE como suas imagens do Figma!
+
+═══════════════════════════════════════════════════════════════
