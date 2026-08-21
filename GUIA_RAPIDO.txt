@@ -1,0 +1,89 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         STZ LAUNCHER - GUIA RÁPIDO DE INSTALAÇÃO             ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📦 PASSO 1: INSTALAR DEPENDÊNCIAS
+══════════════════════════════════════════════════════════════
+
+Abra o PowerShell ou CMD nesta pasta e execute:
+
+    pip install Pillow
+
+Ou simplesmente dê duplo clique em: INICIAR_LAUNCHER.bat
+(ele instala automaticamente)
+
+
+🚀 PASSO 2: EXECUTAR O LAUNCHER
+══════════════════════════════════════════════════════════════
+
+Opção A (Mais Fácil):
+    → Duplo clique em: INICIAR_LAUNCHER.bat
+
+Opção B (Manual):
+    → Duplo clique em: launcher.py
+    OU
+    → No terminal: python launcher.py
+
+
+⚙️ PASSO 3: CONFIGURAÇÃO INICIAL
+══════════════════════════════════════════════════════════════
+
+Na primeira execução:
+
+1. Clique em OK no assistente de configuração
+2. Selecione o EMULADOR (.exe)
+   Exemplo: C:\Program Files\Fusion\Fusion.exe
+3. Selecione a ROM do jogo (.bin, .gen, .md, .smd)
+   Exemplo: C:\Games\Sonic2.bin
+4. Pronto! Clique em JOGAR
+
+
+🎮 RECURSOS
+══════════════════════════════════════════════════════════════
+
+✓ Redimensionar janela: Arraste as bordas
+✓ Tela cheia: Pressione F11
+✓ Sair da tela cheia: Pressione ESC
+✓ Reconfigurar: Clique em CONFIGURAÇÕES
+
+
+📁 ARQUIVOS IMPORTANTES
+══════════════════════════════════════════════════════════════
+
+launcher.py                                    → Código principal
+INICIAR_LAUNCHER.bat                           → Executar fácil
+launcher_config.json                           → Suas configurações
+Sonic the Hedgehog 2 - Launcher Editável.png  → Imagem de fundo
+STZ LAUNCHER.png                               → Logo
+
+
+🔧 PROBLEMAS COMUNS
+══════════════════════════════════════════════════════════════
+
+❌ "Python não encontrado"
+   → Instale em: https://www.python.org/downloads/
+   → Marque "Add Python to PATH" na instalação
+
+❌ "Pillow não instalado"
+   → Execute: pip install Pillow
+
+❌ "Imagens não aparecem"
+   → Verifique se os arquivos PNG estão na mesma pasta
+
+❌ "Emulador não inicia"
+   → Verifique se o caminho do emulador está correto
+   → Teste abrir o emulador manualmente primeiro
+
+
+💡 DICAS
+══════════════════════════════════════════════════════════════
+
+• O launcher funciona com QUALQUER jogo Genesis/Mega Drive
+• Você pode alterar emulador e ROM a qualquer momento
+• As configurações são salvas automaticamente
+• Compatível com: Kega Fusion, RetroArch, Gens, etc.
+
+
+═══════════════════════════════════════════════════════════════
+              Divirta-se! 🎮 Feito com ❤️
+═══════════════════════════════════════════════════════════════

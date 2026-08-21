@@ -1,0 +1,108 @@
+╔═══════════════════════════════════════════════════════════════╗
+║          STZ LAUNCHER MODERNO - GUIA RÁPIDO                   ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🚀 EXECUTAR AGORA (MAIS FÁCIL)
+══════════════════════════════════════════════════════════════
+
+1. Duplo clique em:
+   
+   👉 INICIAR_LAUNCHER.bat
+
+2. Pronto! O launcher abre automaticamente
+
+
+📦 INSTALAÇÃO MANUAL
+══════════════════════════════════════════════════════════════
+
+Se o .bat não funcionar, faça manualmente:
+
+1. Abra o PowerShell ou CMD nesta pasta
+
+2. Execute:
+   pip install customtkinter
+
+3. Execute:
+   python launcher_moderno.py
+
+
+✨ INTERFACE MODERNA
+══════════════════════════════════════════════════════════════
+
+O launcher possui:
+
+✓ Design dark theme elegante
+✓ Botões grandes com cores vibrantes
+✓ Status visual do emulador e ROM
+✓ Animações suaves
+✓ Modo tela cheia (F11)
+
+
+🎮 COMO USAR
+══════════════════════════════════════════════════════════════
+
+PRIMEIRA VEZ:
+
+1. Clique em "⚙ CONFIGURAÇÕES"
+2. Clique em "📁 Selecionar Emulador"
+   → Escolha o .exe do emulador (ex: Fusion.exe)
+3. Clique em "📁 Selecionar ROM"
+   → Escolha o arquivo do jogo (ex: Sonic2.bin)
+4. Clique em "✓ Fechar"
+5. Clique em "▶ JOGAR"
+
+PRÓXIMAS VEZES:
+
+1. Clique em "▶ JOGAR"
+2. Divirta-se! 🎉
+
+
+⌨️ ATALHOS
+══════════════════════════════════════════════════════════════
+
+F11  = Tela cheia
+ESC  = Sair da tela cheia
+
+
+🎨 VISUAL
+══════════════════════════════════════════════════════════════
+
+▶ JOGAR            → Botão GRANDE, VERDE, destaque
+⚙ CONFIGURAÇÕES    → Botão azul
+ℹ SOBRE            → Botão roxo
+✕ SAIR             → Botão vermelho
+
+Status com cores:
+✓ Verde   = Configurado e funcionando
+⚠ Amarelo = Precisa configurar
+✗ Vermelho = Erro ou não encontrado
+
+
+🔧 PROBLEMAS?
+══════════════════════════════════════════════════════════════
+
+❌ "Python não encontrado"
+   → Instale: https://www.python.org/downloads/
+   → Marque "Add Python to PATH"
+
+❌ "CustomTkinter não instalado"
+   → Execute: pip install customtkinter
+
+❌ "Launcher não abre"
+   → Abra PowerShell nesta pasta
+   → Execute: python launcher_moderno.py
+   → Veja os erros que aparecem
+
+
+💡 DICAS
+══════════════════════════════════════════════════════════════
+
+• A janela pode ser redimensionada livremente
+• As configurações são salvas automaticamente
+• Use F11 para jogar em tela cheia
+• Compatível com qualquer emulador Genesis/Mega Drive
+
+
+═══════════════════════════════════════════════════════════════
+              APROVEITE O LAUNCHER MODERNO! 🎮✨
+═══════════════════════════════════════════════════════════════
